@@ -9,14 +9,17 @@ to /output/entry.txt. Pure standard library, fully deterministic.
 import os
 
 LABEL = (
-    "Plastic fork (c. 2024). Used once for lunch, then buried for a "
+    "Plastic fork (c. 2024). Used once at lunch, then buried for a "
     "thousand years. It outlived its owners."
 )
 
+MAX_CHARS = 200
+
 
 def main() -> None:
-    assert 1 <= len(LABEL) <= 200, f"label length {len(LABEL)} out of range"
+    assert 1 <= len(LABEL) <= MAX_CHARS, f"label length {len(LABEL)} out of range"
     assert "\n" not in LABEL, "label must be a single line"
+    assert LABEL.isascii(), "label must be plain ASCII English text"
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:

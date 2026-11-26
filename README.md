@@ -8,7 +8,7 @@ A one-line museum label for the [Museum of the Year 3000](https://make.fun/bount
 
 ## Entry
 
-> Plastic fork (c. 2024). Used once for lunch, then buried for a thousand years. It outlived its owners.
+> Plastic fork (c. 2024). Used once at lunch, then buried for a thousand years. It outlived its owners.
 
 ## How it works
 
